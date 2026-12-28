@@ -31,9 +31,10 @@ Open pull requests on [microsoft/FreeHand](https://github.com/microsoft/FreeHand
 | [form-mcp-app](https://github.com/AnthonyAus/form-mcp-app) | A JSON contract of questions drawn as a form in the conversation |
 | [task-breakdown-tracker](https://github.com/AnthonyAus/task-breakdown-tracker) | OpenSpec task progress as a live, self-polling card |
 | [knowledge-semantic-layer](https://github.com/AnthonyAus/knowledge-semantic-layer) | `sem` — typed facts over a bundle, answered by Datalog entailment |
+| [contextual-tracker-mcp](https://github.com/AnthonyAus/contextual-tracker-mcp) | Which documents of a Space this conversation is about — ranked, with its reasons |
 | [okf-knowledge-skill](https://github.com/AnthonyAus/okf-knowledge-skill) | An agent skill that maintains an OKF v0.3 knowledge bundle |
 
-They are one system rather than five: the knowledge lives in markdown on disk and every tool is a
+They are one system rather than six: the knowledge lives in markdown on disk and every tool is a
 different reader of the same bytes.
 
 ### Also
