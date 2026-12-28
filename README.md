@@ -4,11 +4,11 @@ I build tools for [Freehand](https://microsoft.github.io/FreeHand/) — Microsof
 the knowledge plane underneath them: MCP apps and skills, a curated markdown bundle, and a
 deterministic semantic layer over it.
 
-**📝 I write things down: [anthonyaus.github.io/blog](https://anthonyaus.github.io/blog/)**
+**📝 I write things down: [notes](https://github.com/AnthonyAus/blog)** — currently private while the drafts mature; it goes public when they do.
 
 ### Start here
 
-- **[A knowledge plane in Freehand: two PRs, six apps, and one queryable brain](https://anthonyaus.github.io/blog/a-knowledge-plane-in-freehand/)** — the map of everything below, and the measured case for a queryable knowledge layer.
+- **[A knowledge plane in Freehand: two PRs, six apps, and one queryable brain](https://github.com/AnthonyAus/blog)** — the map of everything below, and the measured case for a queryable knowledge layer.
 
 ### Freehand contributions
 
